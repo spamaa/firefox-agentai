@@ -1,0 +1,7 @@
+{
+    "prompt": "Przeanalizuj załączony zrzut ekranu.\n\nZnajduje się na nim pytanie rekrutacyjne.\n\nOdczytaj pytanie i przygotuj odpowiedź w języku polskim. Odpowiedź powinna być zwięzła, a jej przeczytanie nie powinno zająć więcej niż 2 minuty.\n\nNie tłumacz pytania. Przygotuj bezpośrednio odpowiedź rekrutacyjną.",
+    "viewport_path": "captures/viewport.png",
+	"vision_client": "openai",
+    "hotkey": "ctrl+alt+f12",
+    "exit_hotkey": "ctrl+c"
+}

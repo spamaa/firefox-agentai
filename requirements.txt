@@ -3,3 +3,4 @@ mss
 Pillow
 psutil
 pywinauto
+openai
